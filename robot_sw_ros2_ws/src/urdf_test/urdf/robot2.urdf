@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro" name="urdf_test">
+    <!-- BASE -->
+    <link name="base_link">
+        <visual>
+            <geometry>
+                <box size="0.5 0.5 0.1"/>
+            </geometry>
+            <material name="blue">
+                <color rgba="0 0 1 1"/>
+            </material>
+        </visual>
+    </link>
+
+    <!-- BODY LINK -->
+    <joint name="body_joint" type="revolute">
+        <parent link="base_link"/>
+        <child link="body"/>
+        <origin xyz="0 0 0.1"/>
+        <axis xyz="0 0 1"/>
+        <limit lower="-3.14" upper="3.14" velocity="1.0" effort="100"/>
+    </joint>
+
+    <link name="body">
+        <visual>
+            <geometry>
+                <box size="0.3 0.3 0.5"/>
+            </geometry>
+            <material name="red">
+                <color rgba="1 0 0 1"/>
+            </material>
+        </visual>
+    </link>
+
+    <!-- ARM LINK -->
+    <joint name="arm_joint" type="revolute">
+        <parent link="body"/>
+        <child link="arm"/>
+        <origin xyz="0 0 0.3"/>
+        <axis xyz="0 1 0"/>
+        <limit lower="-1.57" upper="1.57" velocity="1.0" effort="100"/>
+    </joint>
+
+    <link name="arm">
+        <visual>
+            <geometry>
+                <cylinder radius="0.05" length="0.4"/>
+            </geometry>
+            <material name="green">
+                <color rgba="0 1 0 1"/>
+            </material>
+        </visual>
+    </link>
+</robot>

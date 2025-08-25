@@ -1,0 +1,47 @@
+# Python virtual environments
+AI/yolov8_env/
+**/venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ROS2 build and install directories
+build/
+install/
+log/
+**/latest_build
+
+# ROS2 bag files
+*.bag
+*.db3
+*.db3-shm
+*.db3-wal
+
+# Symlinks and problematic files
+**/bin/python
+**/bin/python3
+**/bin/python3.*
+**/lib64
+*.so
+
+# CUDA packages
+*.deb
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Large binary files
+*.tar.gz
+*.zip
+*.rar*.zip

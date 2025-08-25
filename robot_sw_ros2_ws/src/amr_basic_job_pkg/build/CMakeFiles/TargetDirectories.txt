@@ -1,0 +1,10 @@
+/home/amap/Trobotics2_ros_ws/src/basic_job_pkg/build/CMakeFiles/uninstall.dir
+/home/amap/Trobotics2_ros_ws/src/basic_job_pkg/build/CMakeFiles/basic_job_pkg_uninstall.dir
+/home/amap/Trobotics2_ros_ws/src/basic_job_pkg/build/CMakeFiles/job_node.dir
+/home/amap/Trobotics2_ros_ws/src/basic_job_pkg/build/CMakeFiles/test.dir
+/home/amap/Trobotics2_ros_ws/src/basic_job_pkg/build/CMakeFiles/edit_cache.dir
+/home/amap/Trobotics2_ros_ws/src/basic_job_pkg/build/CMakeFiles/rebuild_cache.dir
+/home/amap/Trobotics2_ros_ws/src/basic_job_pkg/build/CMakeFiles/list_install_components.dir
+/home/amap/Trobotics2_ros_ws/src/basic_job_pkg/build/CMakeFiles/install.dir
+/home/amap/Trobotics2_ros_ws/src/basic_job_pkg/build/CMakeFiles/install/local.dir
+/home/amap/Trobotics2_ros_ws/src/basic_job_pkg/build/CMakeFiles/install/strip.dir

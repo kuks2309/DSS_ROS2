@@ -1,0 +1,2 @@
+source;share/basic_job_pkg/environment/ament_prefix_path.sh
+source;share/basic_job_pkg/environment/path.sh

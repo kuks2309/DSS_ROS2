@@ -1,0 +1,12 @@
+names:
+- lane
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: dss_ai
+  url: https://universe.roboflow.com/abcda-ycdj2/dss_ai/dataset/1
+  version: 1
+  workspace: abcda-ycdj2
+test: /mnt/c/Project/DSS_ROS2/AI/dataset/test/images
+train: /mnt/c/Project/DSS_ROS2/AI/dataset/train/images
+val: /mnt/c/Project/DSS_ROS2/AI/dataset/valid/images

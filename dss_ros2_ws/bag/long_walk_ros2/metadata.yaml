@@ -1,0 +1,149 @@
+rosbag2_bagfile_information:
+  compression_format: ''
+  compression_mode: ''
+  custom_data: null
+  duration:
+    nanoseconds: 161107188512
+  files:
+  - duration:
+      nanoseconds: 161107188512
+    message_count: 49055
+    path: long_walk_ros2.db3
+    starting_time:
+      nanoseconds_since_epoch: 1606499362415500832
+  message_count: 49055
+  relative_file_paths:
+  - long_walk_ros2.db3
+  ros_distro: rosbags
+  starting_time:
+    nanoseconds_since_epoch: 1606499362415500832
+  storage_identifier: sqlite3
+  topics_with_message_count:
+  - message_count: 21
+    topic_metadata:
+      name: /rosout
+      offered_qos_profiles: "- avoid_ros_namespace_conventions: false\n  deadline:
+        {nsec: 4294967295, sec: 2147483647}\n  depth: 0\n  durability: 1\n  history:
+        3\n  lifespan: {nsec: 4294967295, sec: 2147483647}\n  liveliness: 1\n  liveliness_lease_duration:
+        {nsec: 4294967295, sec: 2147483647}\n  reliability: 1"
+      serialization_format: cdr
+      type: rosgraph_msgs/msg/Log
+      type_description_hash: RIHS01_b5b2c2cc0b32a8673810d3d77306a22cf8667a40ddbd92214b9d73dfd483b729
+  - message_count: 1
+    topic_metadata:
+      name: /velodyne_node/parameter_descriptions
+      offered_qos_profiles: "- avoid_ros_namespace_conventions: false\n  deadline:
+        {nsec: 4294967295, sec: 2147483647}\n  depth: 0\n  durability: 1\n  history:
+        3\n  lifespan: {nsec: 4294967295, sec: 2147483647}\n  liveliness: 1\n  liveliness_lease_duration:
+        {nsec: 4294967295, sec: 2147483647}\n  reliability: 1"
+      serialization_format: cdr
+      type: dynamic_reconfigure/msg/ConfigDescription
+      type_description_hash: RIHS01_499d86dffa77eddf9f1d4e3c58eeb9fb8a86f7f4764d418a87c3a11ea56a006c
+  - message_count: 1
+    topic_metadata:
+      name: /velodyne_node/parameter_updates
+      offered_qos_profiles: "- avoid_ros_namespace_conventions: false\n  deadline:
+        {nsec: 4294967295, sec: 2147483647}\n  depth: 0\n  durability: 1\n  history:
+        3\n  lifespan: {nsec: 4294967295, sec: 2147483647}\n  liveliness: 1\n  liveliness_lease_duration:
+        {nsec: 4294967295, sec: 2147483647}\n  reliability: 1"
+      serialization_format: cdr
+      type: dynamic_reconfigure/msg/Config
+      type_description_hash: RIHS01_b6a18e5bd043a701a6c334817f18c3ab13c7633575f3e09d7ffa9bd035c4ed7b
+  - message_count: 1
+    topic_metadata:
+      name: /cloud_node/parameter_updates
+      offered_qos_profiles: "- avoid_ros_namespace_conventions: false\n  deadline:
+        {nsec: 4294967295, sec: 2147483647}\n  depth: 0\n  durability: 1\n  history:
+        3\n  lifespan: {nsec: 4294967295, sec: 2147483647}\n  liveliness: 1\n  liveliness_lease_duration:
+        {nsec: 4294967295, sec: 2147483647}\n  reliability: 1"
+      serialization_format: cdr
+      type: dynamic_reconfigure/msg/Config
+      type_description_hash: RIHS01_b6a18e5bd043a701a6c334817f18c3ab13c7633575f3e09d7ffa9bd035c4ed7b
+  - message_count: 1
+    topic_metadata:
+      name: /cloud_node/parameter_descriptions
+      offered_qos_profiles: "- avoid_ros_namespace_conventions: false\n  deadline:
+        {nsec: 4294967295, sec: 2147483647}\n  depth: 0\n  durability: 1\n  history:
+        3\n  lifespan: {nsec: 4294967295, sec: 2147483647}\n  liveliness: 1\n  liveliness_lease_duration:
+        {nsec: 4294967295, sec: 2147483647}\n  reliability: 1"
+      serialization_format: cdr
+      type: dynamic_reconfigure/msg/ConfigDescription
+      type_description_hash: RIHS01_499d86dffa77eddf9f1d4e3c58eeb9fb8a86f7f4764d418a87c3a11ea56a006c
+  - message_count: 10700
+    topic_metadata:
+      name: /imu/data
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/Imu
+      type_description_hash: RIHS01_7d9a00ff131080897a5ec7e26e315954b8eae3353c3f995c55faf71574000b5b
+  - message_count: 10700
+    topic_metadata:
+      name: /imu/mag
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: geometry_msgs/msg/Vector3Stamped
+      type_description_hash: RIHS01_d4829622288cbb443886e7ea94ea5671a3b1be6bab4ad04224432a65f7d7887a
+  - message_count: 10700
+    topic_metadata:
+      name: /imu/rpy
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: geometry_msgs/msg/Vector3Stamped
+      type_description_hash: RIHS01_d4829622288cbb443886e7ea94ea5671a3b1be6bab4ad04224432a65f7d7887a
+  - message_count: 10700
+    topic_metadata:
+      name: /imu/temperature
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: std_msgs/msg/Float32
+      type_description_hash: RIHS01_7170d3d8f841f7be3172ce5f4f59f3a4d7f63b0447e8b33327601ad64d83d6e2
+  - message_count: 1606
+    topic_metadata:
+      name: /velodyne_packets
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: velodyne_msgs/msg/VelodyneScan
+      type_description_hash: RIHS01_4e4edd7152e8bd604311d8b2e68e4c1b0771c8ce72700de79f6d1418aa242b3c
+  - message_count: 1684
+    topic_metadata:
+      name: /extended_fix
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: gps_common/msg/GPSFix
+      type_description_hash: RIHS01_49cea8d05d71dfc3840c361768878a6474bc5716a57159d0d15b7c27d94d3d91
+  - message_count: 504
+    topic_metadata:
+      name: /fix
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/NavSatFix
+      type_description_hash: RIHS01_62223ab3fe210a15976021da7afddc9e200dc9ec75231c1b6a557fc598a65404
+  - message_count: 504
+    topic_metadata:
+      name: /odom
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: nav_msgs/msg/Odometry
+      type_description_hash: RIHS01_3cc97dc7fb7502f8714462c526d369e35b603cfc34d946e3f2eda2766dfec6e0
+  - message_count: 318
+    topic_metadata:
+      name: /diagnostics
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: diagnostic_msgs/msg/DiagnosticArray
+      type_description_hash: RIHS01_5a8a36efb05fb25070fa0fb3810290c0e6cd4862b54a8fb975a1ee8dc55a333e
+  - message_count: 1606
+    topic_metadata:
+      name: /velodyne_points
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/PointCloud2
+      type_description_hash: RIHS01_9198cabf7da3796ae6fe19c4cb3bdd3525492988c70522628af5daa124bae2b5
+  - message_count: 8
+    topic_metadata:
+      name: /rosout_agg
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: rosgraph_msgs/msg/Log
+      type_description_hash: RIHS01_b5b2c2cc0b32a8673810d3d77306a22cf8667a40ddbd92214b9d73dfd483b729
+  version: 8
